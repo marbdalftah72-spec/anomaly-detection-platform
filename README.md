@@ -1,3 +1,5 @@
+![Anomaly Detection logo](docs/assets/logo.svg)
+
 # Anomaly Detection Platform
 
 A runnable Python-standard-library-only platform for univariate,
@@ -50,4 +52,4 @@ MIT — see LICENSE.
 
 <p align="center"><a href="https://github.com/marbdalftah72-spec/anomaly-detection-platform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=anomaly-detection-platform&theme=tokyonight&hide_border=true" alt="Anomaly Detection Platform card"/></a></p>
 
-<p align="center"><a href="https://marbdalftah72-spec.github.io/portfolio/">🌐 Portfolio</a> · <a href="https://github.com/marbdalftah72-spec">GitHub Profile</a></p>
+<p align="center"><a href="https://marbdalftah72-spec.github.io/portfolio/">🌐 Portfolio</a> · <a href="https://github.com/marbdalftah72-spec">GitHub Profile</a></p
