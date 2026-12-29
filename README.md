@@ -2,6 +2,8 @@
 
 # Anomaly Detection Platform
 
+[![CI](https://github.com/marbdalftah72-spec/anomaly-detection-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/marbdalftah72-spec/anomaly-detection-platform/actions/workflows/ci.yml)
+
 A runnable Python-standard-library-only platform for univariate,
 multivariate, seasonal and streaming anomaly detection, with ensemble scoring,
 alert rules, persistence, reporting, a CLI and an API-like in-process interface.
